@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <h1>Đơn Gia Nhập Hội Fan Cuồng Đội Tuyển Việt Nam</h1>
+    <p>
+      Chào mừng bạn đến với hội những trái tim đỏ rực , cháy hết mình vì màu cờ
+      sắc áo!💫😸
+    </p>
+    <form action="">
+      <label for="fullname"
+        >Họ và tên (nhập đúng để chúng tôi gọi bạn đi bão nha !):</label
+      >
+      <br />
+      <input
+        type="text"
+        id="fullname"
+        name="fullname"
+        placeholder="VD:Nguyễn Văn Toàn"
+        required
+        size="30"
+      />
+      <br />
+      <br />
+
+      <!-- email -->
+
+      <label for="email">Email để nhận link xem bóng đá chất lượng cao:</label>
+      <br />
+      <input
+        type="text"
+        id="email"
+        name="email"
+        placeholder="VD: Quanghi176@gmail.com"
+        required
+        size="30"
+      />
+      <br /><br />
+
+      <!-- story 
+       spellcheck dùng để hiện gạch chân đỏ khi viết sai chính tả-->
+      <label for="feeling">Mô tả cảm xúc khi Việt Nam ghi bàn phúc 90+:</label>
+      <br />
+      <textarea
+        name="feeling"
+        id="feeling"
+        placeholder=" Mô tả thật lòng cảm xúc của bạn!...."
+        rows="5"
+        cols="50"
+        spellcheck=""
+      ></textarea>
+
+      <br /><br />
+
+      <!-- giới tính
+     fieldset dùng để nhóm các phần tử lại cho gọn gàng hơn , ngoiaf ra nó còn giúp tạo được thẻ legend giúp đẹp hơn 
+     *3 giới tính đều có name giống nhau thì html sẽ hiểu nó chung 1 nhóm và chỉ được chọn 1 , nếu tên khác nhau thì sẽ chọn được cả 3
+     
+      -->
+      <fieldset>
+        <legend>Giới tính của bạn</legend>
+        <label for="male">
+          <input id="male" type="radio" name="gender" value="male" />
+          Nam
+        </label>
+        <br />
+        <label for="female">
+          <input id="female" type="radio" name="gender" value="female" />
+          Nữ
+        </label>
+        <br />
+        <label for="noThing">
+          <input id="noThing" type="radio" name="gender" value="other" />
+          Bia Đia
+        </label>
+      </fieldset>
+
+      <!-- tạo danh sách đổ xuống  
+       dùng thẻ select và option -->
+      <br /><br />
+
+      <!-- vị tí đá yêu thích -->
+      <label for="position">Bạn thích chơi ở vị trí nào trên sân bóng </label>
+      <select name="position" id="position">
+        <option value="tiền đạo">Tiền đạo của trận</option>
+        <option value="thủ môn ">Thủ môn của trận</option>
+        <option value="tiền vệ">Tiền vệ của trận</option>
+        <option value="hậu vệ">Hậu vệ của trận</option>
+      </select>
+
+      <br /><br />
+      <!-- mức độ fan cuồng  -->
+      <label for="fanLevel">Mức độ fa cuồng của bạn từ 1 tới 10</label>
+      <input
+        type="number"
+        id="fanLevel"
+        name="fanLevel"
+        min="1"
+        max="10"
+        strep="1"
+      />
+      <br /><br />
+      <!-- cầu thủ yêu thích
+        -->
+      <label for="favorite-player">Cầu thủ yêu thích nhất: </label>
+      <input
+        type="text"
+        id="favorite-player"
+        name="favorite-player"
+        list="players"
+      />
+      <datalist id="players">
+        <option value="Quang hải"></option>
+        <option value="Văn hậu"></option>
+        <option value="Công công"></option>
+        <option value="Xuân sơn"></option>
+        <option value="văn lâm"></option>
+        <option value="Duy mạnh"></option>
+        <option value="khom biết luôn"></option>
+      </datalist>
+      <br><br>
+      <!-- cam kết -->
+       <p><b>Bạn có cam kết không quay lưng khi đội tuyển đá chưa được tốt?</b></p>
+       <label for="agree" ">Tôi đồng ý</label>
+       <input 
+        type="checkbox"
+        id="agree"
+        name="agree">
+      <br><br>
+<!-- nút -button -->
+    <button type="submit">Gửi đơn (chuẩn bị đi bão thôi)</button>
+    <button type="reset">Xóa hết (Viết lại đơn mới)</button>
+    <button type="button"></button>
+
+
+    </form>
+  </body>
+</html>

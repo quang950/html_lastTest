@@ -1,0 +1,19 @@
+p {
+  color: #a3a3a3;
+  font-weight: bold;
+}
+
+.parent {
+  background-color: #7c63f8;
+  width: 50vh;
+  height: 50vw;
+}
+.child {
+  background-color: #bab4fe;
+  width: 30%;
+  height: 50%;
+}
+
+
+
+/* note: độ dài của 1 dòng chỉ nên có 75 kí tự */

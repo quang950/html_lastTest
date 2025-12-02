@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>tinh Tuoi</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 12px;
+      }
+      .box {
+        border: 1px solid#999;
+        width: 420px;
+        padding: 12px;
+      }
+      .row {
+        margin: 9px 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Giao Diện tính Tuổi</h1>
+    <div class="box">
+      <div class="row">
+        <label for="namsinh">Năm Sinh: </label>
+        <input
+          id="namsinh"
+          name="namsinh"
+          type="text"
+          placeholder="1999"
+          size="30"
+        />
+        <button type="button" onclick="Xuly()">Tính Tuổi</button>
+      </div>
+      <label>Tuoi: </label>
+      <span id="ketqua"></span>
+    </div>
+    <script>
+      function Xuly() {
+        var namsinh = document.getElementById("namsinh").value;
+        var tuoiHienTai = new Date().getFullYear();
+        var tuoi = tuoiHienTai - namsinh;
+        document.getElementById("ketqua").innerText = tuoi;
+      }
+    </script>
+  </body>
+</html>
+<!-- background: #833ab4;
+        background: linear-gradient(
+          90deg,
+          rgba(131, 58, 180, 1) 0%,
+          rgba(253, 29, 29, 1) 50%,
+          rgba(252, 176, 69, 1) 100% -->
+
+<br />
+<br />
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      .hop {
+        border: 1px solid #999;
+        padding: 12px;
+        width: 420px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hop">
+      <div class="hang">
+        <label for="namSinh">Năm sinh</label>
+        <input
+          type="text"
+          id="namSinh"
+          name="namSinh"
+          placeholder="Nhập Năm Sinh"
+        />
+        <button type="button" onclick="Process()">Tính</button>
+      </div>
+      <label>Tuoi</label>
+      <span id="output"></span>
+    </div>
+    <script>
+      function Process() {
+        var NaamSinh = document.getElementById("namSinh").value;
+        var namHienTai = new Date().getFullYear();
+        var ketqua = namHienTai - NaamSinh;
+        document.getElementById("output").innerText = ketqua;
+      }
+    </script>
+  </body>
+</html>

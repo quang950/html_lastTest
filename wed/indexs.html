@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký chuyến bay xyz</title>
+    <style>
+      /* Các quy tắc CSS được trích từ hình ảnh */
+      label {
+        display: block;
+      }
+
+      .fl {
+        float: left;
+        margin-right: 0.6em;
+      }
+
+      .div-sep {
+        float: left;
+        margin-right: 0.6em;
+      }
+
+      .div-simple {
+        float: left;
+        padding-top: 0.5em;
+      }
+
+      fieldset {
+        width: 300px;
+        margin-bottom: 0.2em;
+      }
+      /* Hết các quy tắc CSS được trích từ hình ảnh */
+
+      /* CSS bổ sung để căn chỉnh và làm sạch float */
+      .fl::after,
+      .div-sep::after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+
+      #mainForm {
+        width: 38em; /* Điều chỉnh tổng chiều rộng cho phù hợp */
+      }
+
+      /* Đảm bảo phần tử bao quanh (div) cho các input float được dọn dẹp */
+      .fl-container::after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .content {
+        padding: 12px;
+        width: 420px;
+      }
+      .fieldset-top {
+        width: auto;
+        padding: 12px;
+        margin-bottom: 12em;
+        gap: 12px;
+        display: flex;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="mainForm">
+      <form>
+        <div>
+          <fieldset id="BrandName">
+            <legend>Hàng không Con Vịt Trời</legend>
+            <div class="fl-container">
+              <div class="fl">
+                <label>Bước chọn thông tin chuyến bay</label>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+
+        <div>
+          <fieldset>
+            <legend>Chuyến bay</legend>
+            <div class="fl-container">
+              <div class="fl">
+                <label for="from">Đi từ:</label>
+                <select name="from" id="from">
+                  <option value="">Chọn nơi đi</option>
+                  <option value="SGN" selected>Sài Gòn</option>
+                  <option value="HN">Hà Nội</option>
+                </select>
+              </div>
+
+              <div class="fl">
+                <label for="to">Đến:</label>
+                <select name="to" id="to">
+                  <option value="">Chọn nơi đến</option>
+                  <option value="SGN" selected>Sài Gòn</option>
+                  <option value="HN">Hà Nội</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="div-simple">
+              Khứ hồi:
+              <input
+                type="radio"
+                name="dir"
+                value="oneway"
+                checked="checked"
+                id="oneway"
+              />
+              <label for="oneway" style="display: inline">Một chiều</label>
+              <input type="radio" name="dir" value="return" id="return" />
+              <label for="return" style="display: inline">Khứ hồi</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div>
+          <fieldset>
+            <legend>Ngày đi</legend>
+            <div class="fl-container">
+              <div class="fl">
+                <label for="travelDay">Ngày</label>
+                <select name="travelDay" id="travelDay">
+                  <option value="1" selected>1</option>
+                  <option value="2">2</option>
+                  <option value="3">29</option>
+                </select>
+              </div>
+
+              <div class="div-sep">
+                <label for="travelMonth">Tháng</label>
+                <select name="travelMonth" id="travelMonth">
+                  <option value="1" selected>Tháng 1</option>
+                  <option value="2">Tháng 2</option>
+                  <option value="3">Tháng 3</option>
+                </select>
+              </div>
+
+              <div class="fl">
+                <label for="travelYear">Năm</label>
+                <select name="travelYear" id="travelYear">
+                  <option value="2019">2019</option>
+                  <option value="2020">2020</option>
+                  <option value="2021" selected>2021</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+
+        <div>
+          <fieldset>
+            <legend>Bước kế tiếp</legend>
+            <div class="fl"></div>
+          </fieldset>
+        </div>
+
+        <div>
+          <input type="submit" value="Thanh toán" />
+          <input type="reset" value="Xóa form" />
+        </div>
+      </form>
+    </div>
+
+    <br /><br />
+    <div class="content">
+      <fieldset class="fieldset-top">
+        <legend>Nội Dung Bao Quanh Wed và Ứng Dụng</legend>
+        <ul type="square">
+          <li>
+            Internet là mạng lưới toàn cầu , chúng được kết nối với nhau bằng
+            nhiều mạng nhỏ phục vụ cho việc truyền dữ liệu <br />
+          </li>
+          <li>
+            Wedsite là 1 tập hợp các trang ( wedpage) có liên kết với nhau ,
+            chúng được lưu trên server, và được truy cập bằng 1 tên miền hoặc 1
+            ip. <br />
+          </li>
+          <li>
+            Wedpage là 1 file html hiển thị nội dung bên của trang khi mở bằng
+            trình duyệt
+          </li>
+          <li>
+            Domain name là tên miền (vd: example.com ) dùng để truy cập wedsite
+          </li>
+          <li>
+            IP Address là địa chỉ số của wedsite dùng để định vị 1 máy chủ trên
+            mạng
+          </li>
+          <li>
+            DNS server là hệ thống dịch (mapping) dùng để dịch domain name -> ip
+            address
+          </li>
+          <h2>giải thích ngắn gọn về mục đích của DNS server</h2>
+          <li>
+            DNS server có nhiệm vụ dịch địa chỉ tên miền thành địa chỉ ip tương
+            ứng , nhờ đó User chỉ cần nhớ tên miền mà không cần phải nhớ địa chỉ
+            IP
+          </li>
+          <h2>Sự ánh xạ giữa IP address và Domain:</h2>
+          <li>
+            Domain name là tên miền dễ nhớ để người dùng nhập , IP address là
+            địa chỉ thật của máy chủ <br />
+            ->>DNS server nắm bảng ánh xạ của ip address -> domain name , khi
+            người dùng nhập domainname thì DNS sẽ tìm ra được IP của máy chủ để
+            người dùng truy cập. <br />
+            -Tóm lại: DNS nắm bảng ánh xạ giữa Domain và IP giúp người dùng dễ
+            sử dụng hơn
+          </li>
+        </ul>
+      </fieldset>
+    </div>
+
+
+
+    
+  </body>
+</html>

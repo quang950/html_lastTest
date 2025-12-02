@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <form>
+      <!--label tạo nội dung của nhãn kế bên ô nhập và for trong label phải liên kết với id trong ô cần nhập -->
+      <label for="email">Email:</label>
+      <br />
+      <input
+        type="email"
+        id="email"
+        placeholder="Nhập email"
+        name="email"
+        
+        required
+      />
+      <br />
+      <br />
+
+      <label for="password">Mật khẩu:</label>
+      <br />
+      <input
+        type="password"
+        id="password"
+        name=" password"
+        placeholder="Nhập password"
+        required
+      />
+      <br />
+      <br />
+      <!-- ô ghi nhớ mật khẩu  -->
+      <label for="">
+        <input
+          type="checkbox"
+          id="remember-password"
+          name="remember-password"
+          checked
+        />
+        Nhớ mật khẩu
+      </label>
+
+      <br />
+      <br />
+      <button>đăng nhập</button>
+    </form>
+  </body>
+</html>
